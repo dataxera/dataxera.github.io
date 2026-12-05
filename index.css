@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Dataxera Sdn Bhd — Corporate & Dataxera Citadel Platform Design System
+   Dataxera — Corporate & Dataxera Citadel Platform Design System
    Brand Palette Derived from Official Dataxera Logo Assets:
    - Primary Slate-Navy: #141c29 (rgb(20, 28, 41) / hsl(217, 34%, 12%))
    - Primary Brand Indigo: #4f46e5 (rgb(79, 70, 229) / hsl(243, 75%, 59%))
@@ -242,18 +242,6 @@ ul, ol {
   height: 36px;
   width: auto;
   display: block;
-}
-
-.brand-sdn-bhd-tag {
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--brand-accent);
-  background-color: var(--brand-accent-soft);
-  padding: 0.22rem 0.5rem;
-  border-radius: var(--radius-xs);
-  line-height: 1;
 }
 
 .nav-links {
@@ -1559,7 +1547,7 @@ ul, ol {
 }
 
 /* ==========================================================================
-   Section 06 — About Dataxera Sdn Bhd & Enterprise Engagement
+   Section 06 — About Dataxera & Enterprise Engagement
    ========================================================================== */
 .corporate-grid {
   display: grid;
@@ -1734,7 +1722,7 @@ ul, ol {
 }
 
 /* ==========================================================================
-   Footer — Dataxera Sdn Bhd (#141c29 Brand Slate-Navy)
+   Footer — Dataxera (#141c29 Brand Slate-Navy)
    ========================================================================== */
 .site-footer {
   background-color: var(--brand-navy);

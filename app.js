@@ -1,5 +1,5 @@
 /**
- * Dataxera Sdn Bhd — Executive & Business-Focused Interactive Experience
+ * Dataxera — Executive & Business-Focused Interactive Experience
  */
 
 const HERO_STAGE_INSIGHTS = {
@@ -513,7 +513,7 @@ function initEnterpriseInquiryForm() {
     const usecase = document.getElementById('inquiry-usecase').value;
     const env = document.getElementById('inquiry-env').value;
 
-    feedback.textContent = `Thank you. Your executive briefing request for ${org} (${usecase} — ${env}) has been prepared. Our team at Dataxera Sdn Bhd can also be reached via github.com/dataxera/citadel.`;
+    feedback.textContent = `Thank you. Your executive briefing request for ${org} (${usecase} — ${env}) has been prepared. Our team can also be reached via github.com/dataxera/citadel.`;
     feedback.classList.add('visible');
     form.reset();
   });
