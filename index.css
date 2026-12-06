@@ -195,6 +195,12 @@ ul, ol {
   text-transform: uppercase;
 }
 
+.release-tag.preview {
+  color: #fde68a;
+  background: hsla(38, 92%, 50%, 0.2);
+  border: 1px solid hsla(38, 92%, 60%, 0.38);
+}
+
 .utility-bar-right {
   display: flex;
   align-items: center;
@@ -671,6 +677,12 @@ ul, ol {
   white-space: nowrap;
 }
 
+.cp-state-badge.preview {
+  color: #fcd34d;
+  background: hsla(38, 92%, 50%, 0.16);
+  border: 1px solid hsla(38, 92%, 60%, 0.3);
+}
+
 .cp-meta {
   font-size: 0.8rem;
   color: var(--text-on-dark-secondary);
@@ -746,6 +758,13 @@ ul, ol {
   border-radius: var(--radius-xs);
   background-color: var(--brand-accent-soft);
   color: var(--brand-accent);
+  white-space: nowrap;
+}
+
+.product-status-pill.preview {
+  background-color: hsl(42, 96%, 92%);
+  color: #92400e;
+  border: 1px solid hsl(40, 88%, 78%);
 }
 
 .product-status-pill.planned {
@@ -1417,6 +1436,12 @@ ul, ol {
 .phase-status.active {
   background-color: var(--brand-accent-soft);
   color: var(--brand-accent);
+}
+
+.phase-status.preview {
+  background-color: hsl(42, 96%, 92%);
+  color: #92400e;
+  border: 1px solid hsl(40, 88%, 78%);
 }
 
 .phase-title {
