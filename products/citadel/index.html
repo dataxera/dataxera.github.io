@@ -5,11 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dataxera Citadel | 100% Open Source Enterprise Data Platform — Dataxera</title>
   <meta name="description" content="Dataxera Citadel is a 100% open-source enterprise data &amp; AI platform built on Kubernetes—designed for Enterprise Entity 360 including Natural Disaster 360, Customer 360, HR 360, and Asset 360." />
+  <meta property="og:site_name" content="Dataxera" />
   <meta property="og:title" content="Dataxera Citadel — 100% Open Source Enterprise Data Platform" />
   <meta property="og:description" content="Unify enterprise data silos, eliminate vendor lock-in, and power Entity 360 decisions with Dataxera Citadel." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://dataxera.github.io/products/citadel/" />
-  <meta property="og:image" content="https://dataxera.github.io/assets/dataxera-citadel.png" />
+  <meta property="og:url" content="https://www.dataxera.com/products/citadel/" />
+  <meta property="og:image" content="https://www.dataxera.com/assets/og-citadel.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Dataxera Citadel — 100% Open Source Enterprise Data and AI Platform on Kubernetes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dataxera Citadel — 100% Open Source Enterprise Data Platform" />
+  <meta name="twitter:description" content="Unify enterprise data silos, eliminate vendor lock-in, and power Entity 360 decisions with Dataxera Citadel." />
+  <meta name="twitter:image" content="https://www.dataxera.com/assets/og-citadel.png" />
+  <meta name="twitter:image:alt" content="Dataxera Citadel — 100% Open Source Enterprise Data and AI Platform on Kubernetes" />
   <link rel="icon" type="image/png" href="../../assets/dataxera-icon.png" />
 
   <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
@@ -42,8 +52,22 @@
         <img src="../../assets/dataxera-horizontal.png" alt="Dataxera" class="brand-horizontal-img" width="132" height="36" />
       </a>
 
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link active">Citadel Platform</a>
+        <a href="../../solutions/index.html" class="nav-link">Entity 360 Solutions</a>
+        <a href="#quick-install" class="nav-link">Quick Install</a>
+        <a href="https://github.com/dataxera/citadel" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub ↗</a>
+      </nav>
+
       <div class="nav-actions">
-        <a href="#company" class="btn btn-primary" id="header-contact-btn">Request Executive Briefing</a>
+        <a href="#company" class="btn btn-primary" id="header-contact-btn">Book Briefing</a>
+        <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
       </div>
     </div>
   </header>
@@ -294,6 +318,10 @@
             <div class="dossier-enterprise-note">
               <strong>Managed by Citadel:</strong> Automatically deployed, encrypted, and connected to the rest of your data platform on Kubernetes—saving your engineering team months of manual configuration.
             </div>
+            <div class="dossier-cta-row">
+              <a href="#quick-install" class="btn btn-primary" id="dossier-deploy-btn">Deploy Full Stack in Minutes ↓</a>
+              <a href="#company" class="btn btn-dark-surface" id="dossier-briefing-btn">Book Architecture Call</a>
+            </div>
           </aside>
         </div>
       </div>
@@ -348,7 +376,7 @@
           </article>
         </div>
 
-        <div class="install-command-box" id="install">
+        <div class="install-command-box" id="quick-install">
           <div class="install-command-header">
             <div>
               <div class="install-command-kicker">QUICK INSTALL // PUBLIC PREVIEW</div>
@@ -402,6 +430,7 @@
                 <li>Multi-project &amp; multi-cluster support</li>
                 <li>Community discussions &amp; updates</li>
               </ul>
+              <a href="#quick-install" class="btn btn-secondary tier-cta-btn" id="citadel-tier-community-cta">Self-Host Free (Quick Install) ↑</a>
             </div>
 
             <div class="tier-box enterprise-tier">
@@ -414,66 +443,55 @@
                 <li>Custom Connectors, Pipelines &amp; Dashboards</li>
                 <li>Executive &amp; Team Enablement Workshops</li>
               </ul>
+              <a href="https://calendar.app.google/q4VjQzyNEBdgwv3b9" target="_blank" rel="noopener noreferrer" class="btn btn-primary tier-cta-btn" id="citadel-tier-enterprise-cta">Book Enterprise Briefing ↗</a>
             </div>
           </div>
         </div>
 
-        <!-- Interactive Enterprise Briefing Request Card -->
-        <div class="inquiry-card">
-          <h3>Request an Executive Briefing</h3>
-          <p>
-            Connect with us to discuss how Dataxera Citadel can unify your data, reduce platform costs, or power your Enterprise Entity 360 initiatives.
+        <!-- Direct Google Calendar Executive Briefing Card -->
+        <div class="booking-card">
+          <div class="booking-status-pill">
+            <span class="booking-status-dot" aria-hidden="true"></span>
+            30-Min Architecture Call &bull; Instant Confirmation
+          </div>
+          <h3>Schedule an Executive Briefing</h3>
+          <p class="booking-lead">
+            Speak directly with Dataxera engineering leadership about deploying Citadel for your organization—pick a time that works for you.
           </p>
 
-          <form id="enterprise-inquiry-form">
-            <div class="form-grid">
-              <div class="form-group">
-                <label class="form-label" for="inquiry-name">Full Name</label>
-                <input class="form-input" type="text" id="inquiry-name" name="name" placeholder="e.g. Ahmad Razak" required />
-              </div>
+          <ul class="booking-highlights">
+            <li>Platform walkthrough of Dataxera Citadel</li>
+            <li>On-premise, air-gapped, or cloud deployment Q&amp;A</li>
+            <li>No-obligation TCO &amp; sovereign architecture scoping</li>
+          </ul>
 
-              <div class="form-group">
-                <label class="form-label" for="inquiry-email">Work Email</label>
-                <input class="form-input" type="email" id="inquiry-email" name="email" placeholder="name@organization.com" required />
-              </div>
+          <div class="booking-cta-actions">
+            <a
+              href="https://calendar.app.google/q4VjQzyNEBdgwv3b9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg booking-cta-btn"
+              id="book-briefing-btn"
+            >
+              <svg class="booking-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              Book Your Executive Briefing ↗
+            </a>
+          </div>
 
-              <div class="form-group">
-                <label class="form-label" for="inquiry-org">Organization / Agency</label>
-                <input class="form-input" type="text" id="inquiry-org" name="organization" placeholder="Company or Government Agency" required />
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="inquiry-usecase">Primary Business Priority</label>
-                <select class="form-select" id="inquiry-usecase" name="usecase">
-                  <option value="Monitoring &amp; Alert 360 (Active Focus)">Monitoring &amp; Alert 360 (Active Focus)</option>
-                  <option value="Consolidate Enterprise Data Platform">Consolidate Enterprise Data Platform</option>
-                  <option value="Customer 360 (Future Roadmap)">Customer 360 (Future Roadmap)</option>
-                  <option value="HR 360 (Future Roadmap)">HR 360 (Future Roadmap)</option>
-                  <option value="Asset &amp; Vendor 360 (Future Roadmap)">Asset &amp; Vendor 360 (Future Roadmap)</option>
-                </select>
-              </div>
-
-              <div class="form-group full-width">
-                <label class="form-label" for="inquiry-env">Preferred Hosting Model</label>
-                <select class="form-select" id="inquiry-env" name="environment">
-                  <option value="On-Premise / Private Data Center">On-Premise / Private Data Center</option>
-                  <option value="Public Cloud (AWS / Google Cloud / Azure)">Public Cloud (AWS / Google Cloud / Azure)</option>
-                  <option value="Hybrid / Multi-Site">Hybrid / Multi-Site</option>
-                </select>
-              </div>
-
-              <div class="form-group full-width">
-                <label class="form-label" for="inquiry-notes">Business Goals &amp; Timeline</label>
-                <textarea class="form-textarea" id="inquiry-notes" name="notes" rows="3" placeholder="Tell us about your current data challenges, target use case, or timeline..."></textarea>
-              </div>
-            </div>
-
-            <button type="submit" class="btn btn-primary btn-lg" id="submit-inquiry-btn" style="width: 100%;">
-              Request Executive Briefing
-            </button>
-
-            <div class="form-feedback" id="inquiry-feedback" role="status" aria-live="polite"></div>
-          </form>
+          <div class="booking-alt-footer">
+            <span>Prefer email or RFP? <a href="mailto:info@koslab.org">info@koslab.org</a></span>
+            <span>
+              Evaluating Community Edition first?
+              <a href="https://github.com/dataxera/citadel" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+              </a>
+            </span>
+          </div>
         </div>
       </div>
     </section>
@@ -518,7 +536,7 @@
             <li><a href="https://github.com/dataxera/citadel" target="_blank" rel="noopener noreferrer" id="footer-link-repo">GitHub: dataxera/citadel ↗</a></li>
             <li><a href="https://github.com/dataxera" target="_blank" rel="noopener noreferrer" id="footer-link-org">GitHub: Dataxera Organization ↗</a></li>
             <li><a href="https://github.com/dataxera/citadel/blob/main/LICENSE.txt" target="_blank" rel="noopener noreferrer" id="footer-link-license">GNU AGPLv3 License ↗</a></li>
-            <li><a href="#company" id="footer-link-contact">Request Executive Briefing</a></li>
+            <li><a href="#company" id="footer-link-contact">Schedule Executive Briefing</a></li>
           </ul>
         </div>
       </div>

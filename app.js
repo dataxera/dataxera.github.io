@@ -310,12 +310,43 @@ const SOLUTION_BLUEPRINTS = {
 document.addEventListener('DOMContentLoaded', () => {
   initStickyHeader();
   initMobileNavigation();
+  initSmoothAnchorLinks();
   initHeroInteractiveStage();
   initStackExplorer();
   initSolutionBlueprints();
-  initEnterpriseInquiryForm();
   initCopyCommandButtons();
 });
+
+function initSmoothAnchorLinks() {
+  const scrollToHash = (hash, behavior = 'smooth') => {
+    if (!hash || hash === '#') return false;
+    const id = hash.slice(1);
+    const target = document.getElementById(id);
+    if (!target) return false;
+    target.scrollIntoView({ behavior, block: 'start' });
+    return true;
+  };
+
+  document.querySelectorAll('a[href*="#"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const url = new URL(link.href, window.location.href);
+      if (url.pathname === window.location.pathname && url.hash) {
+        if (scrollToHash(url.hash, 'smooth')) {
+          e.preventDefault();
+          if (window.location.hash !== url.hash) {
+            history.pushState(null, '', url.hash);
+          }
+        }
+      }
+    });
+  });
+
+  if (window.location.hash) {
+    requestAnimationFrame(() => {
+      scrollToHash(window.location.hash, 'instant');
+    });
+  }
+}
 
 function initStickyHeader() {
   const header = document.getElementById('site-header');
@@ -490,6 +521,13 @@ function initSolutionBlueprints() {
     document.getElementById('bp-questions-list').innerHTML = bp.questions.map(q => `
       <div class="exec-question-card">${q}</div>
     `).join('');
+
+    const ctaEl = document.getElementById('bp-contextual-cta');
+    if (ctaEl) {
+      ctaEl.textContent = bp.isRoadmap
+        ? 'Request Roadmap Early Access ↗'
+        : 'Scope Monitoring & Alert 360 ↗';
+    }
   }
 
   tabs.forEach(tab => {
@@ -501,23 +539,6 @@ function initSolutionBlueprints() {
   });
 
   renderBlueprint('disaster');
-}
-
-function initEnterpriseInquiryForm() {
-  const form = document.getElementById('enterprise-inquiry-form');
-  const feedback = document.getElementById('inquiry-feedback');
-  if (!form || !feedback) return;
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const org = document.getElementById('inquiry-org').value.trim();
-    const usecase = document.getElementById('inquiry-usecase').value;
-    const env = document.getElementById('inquiry-env').value;
-
-    feedback.textContent = `Thank you. Your executive briefing request for ${org} (${usecase} — ${env}) has been prepared. Our team can also be reached via github.com/dataxera/citadel.`;
-    feedback.classList.add('visible');
-    form.reset();
-  });
 }
 
 function initCopyCommandButtons() {

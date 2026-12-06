@@ -77,6 +77,10 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+[id] {
+  scroll-margin-top: 6rem;
+}
+
 body {
   font-family: var(--font-sans);
   background-color: var(--bg-canvas);
@@ -831,7 +835,7 @@ ul, ol {
    Section 01 — Executive Business Value Pillars
    ========================================================================== */
 .section-block {
-  padding: 5.5rem 0;
+  padding: 4rem 0;
   border-bottom: 1px solid var(--border-light);
 }
 
@@ -1416,6 +1420,7 @@ ul, ol {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
   margin-bottom: 0.85rem;
 }
 
@@ -1423,6 +1428,7 @@ ul, ol {
   font-size: 0.88rem;
   font-weight: 700;
   color: var(--brand-navy);
+  white-space: nowrap;
 }
 
 .phase-status {
@@ -1433,6 +1439,7 @@ ul, ol {
   border-radius: var(--radius-xs);
   background-color: var(--bg-subtle);
   color: var(--text-secondary);
+  white-space: nowrap;
 }
 
 .phase-status.active {
@@ -1750,8 +1757,8 @@ ul, ol {
   font-weight: 700;
 }
 
-/* Inquiry Form Card */
-.inquiry-card {
+/* Direct Google Calendar Booking Card */
+.booking-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
@@ -1759,78 +1766,195 @@ ul, ol {
   box-shadow: var(--shadow-md);
 }
 
-.inquiry-card h3 {
-  font-family: var(--font-display);
-  font-size: 1.4rem;
+.booking-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  color: var(--brand-navy);
-  margin-bottom: 0.4rem;
-}
-
-.inquiry-card p {
-  font-size: 0.92rem;
-  color: var(--text-secondary);
-  margin-bottom: 1.5rem;
-}
-
-.form-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-accent);
+  background-color: var(--brand-accent-soft);
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
   margin-bottom: 1rem;
 }
 
-.form-group.full-width {
-  grid-column: 1 / -1;
+.booking-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #10b981;
+  flex-shrink: 0;
 }
 
-.form-label {
-  font-size: 0.82rem;
+.booking-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--brand-navy);
+  margin-bottom: 0.5rem;
+}
+
+.booking-lead {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.booking-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.05rem 1.25rem;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  margin-bottom: 1.5rem;
+}
+
+.booking-highlights li {
+  padding-left: 1.35rem;
+  position: relative;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--brand-navy);
+  line-height: 1.45;
+}
+
+.booking-highlights li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--brand-accent);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.booking-cta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.booking-cta-btn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.booking-btn-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.booking-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.booking-meta-note {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.booking-copy-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
   font-weight: 600;
+  color: var(--brand-accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.booking-copy-btn:hover {
+  color: var(--brand-accent-hover);
+}
+
+.booking-copy-btn.copied {
+  color: #059669;
+  text-decoration: none;
+}
+
+.booking-secondary-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.booking-secondary-link:hover {
   color: var(--brand-navy);
 }
 
-.form-input,
-.form-select,
-.form-textarea {
-  width: 100%;
-  font-family: var(--font-sans);
-  font-size: 0.92rem;
-  color: var(--text-primary);
-  background-color: var(--bg-canvas);
-  border: 1px solid var(--border-light-strong);
-  border-radius: var(--radius-xs);
-  padding: 0.68rem 0.88rem;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
+.booking-alt-footer {
+  margin-top: 1.5rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
 }
 
-.form-input:focus,
-.form-select:focus,
-.form-textarea:focus {
-  outline: none;
-  border-color: var(--brand-accent);
-  background-color: var(--bg-surface);
-}
-
-.form-feedback {
-  display: none;
-  margin-top: 1rem;
-  padding: 1rem;
-  border-radius: var(--radius-sm);
-  background-color: var(--brand-accent-soft);
+.booking-alt-footer a {
+  font-weight: 600;
   color: var(--brand-accent);
-  font-size: 0.88rem;
-  font-weight: 500;
 }
 
-.form-feedback.visible {
-  display: block;
+.booking-alt-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Solutions Page Compact Briefing CTA Banner */
+.briefing-cta-banner {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.briefing-cta-title {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--brand-navy);
+  margin-bottom: 0.5rem;
+  line-height: 1.25;
+}
+
+.briefing-cta-desc {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.briefing-cta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
 }
 
 /* ==========================================================================
@@ -1915,7 +2039,8 @@ ul, ol {
   .stack-workspace,
   .blueprint-top,
   .blueprint-questions-footer,
-  .corporate-grid {
+  .corporate-grid,
+  .briefing-cta-banner {
     grid-template-columns: 1fr;
   }
 
@@ -1949,6 +2074,21 @@ ul, ol {
 @media (max-width: 768px) {
   .container {
     padding: 0 1.25rem;
+  }
+
+  [id] {
+    scroll-margin-top: 5.25rem;
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .corporate-grid > *,
+  .booking-card,
+  .tier-box {
+    min-width: 0;
   }
 
   .utility-bar-right {
@@ -1990,7 +2130,7 @@ ul, ol {
     display: flex;
     flex-direction: column;
     position: absolute;
-    top: 4.75rem;
+    top: 4rem;
     left: 0;
     right: 0;
     background-color: var(--bg-surface);
@@ -1998,6 +2138,10 @@ ul, ol {
     padding: 1.25rem;
     gap: 1rem;
     box-shadow: var(--shadow-md);
+  }
+
+  .section-block {
+    padding: 2.75rem 0;
   }
 
   .hero-product-lockup {
@@ -2017,21 +2161,55 @@ ul, ol {
   }
 
   .pillars-table-grid,
-  .suite-grid,
-  .stack-catalog-grid,
-  .solutions-tabs-nav,
-  .pipeline-stages-grid,
-  .roadmap-timeline,
-  .deployment-options-grid,
-  .tier-comparison,
-  .form-grid,
-  .footer-grid {
-    grid-template-columns: 1fr;
+  .roadmap-timeline {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 0.85rem;
+    padding-bottom: 0.5rem;
+    border: none;
+    background: transparent;
   }
 
   .pillar-cell {
-    border-right: none !important;
-    border-bottom: 1px solid var(--border-light) !important;
+    flex: 0 0 82vw;
+    scroll-snap-align: start;
+    border: 1px solid var(--border-light) !important;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-surface);
+  }
+
+  .roadmap-phase {
+    flex: 0 0 82vw;
+    scroll-snap-align: start;
+  }
+
+  .stack-catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.65rem;
+  }
+
+  .stack-service-item {
+    padding: 0.75rem 0.85rem;
+  }
+
+  .stack-item-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .stack-item-summary {
+    display: none;
+  }
+
+  .suite-grid,
+  .solutions-tabs-nav,
+  .pipeline-stages-grid,
+  .deployment-options-grid,
+  .tier-comparison,
+  .footer-grid {
+    grid-template-columns: 1fr;
   }
 
   .blueprint-top,
@@ -2103,5 +2281,63 @@ ul, ol {
 .phase-cta-link:hover {
   color: var(--brand-accent-deep);
   text-decoration: underline;
+}
+
+/* CRO Enhancements: Hero Bridge, Clickable Cards, Tier & Dossier CTAs */
+.hero-solutions-bridge {
+  margin-top: 1rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.hero-solutions-bridge a {
+  font-weight: 600;
+  color: var(--brand-accent);
+}
+
+.hero-solutions-bridge a:hover {
+  text-decoration: underline;
+}
+
+.cp-card-link {
+  display: block;
+  text-decoration: none;
+  transition: border-color 0.16s var(--ease-out), transform 0.16s var(--ease-out);
+}
+
+.cp-card-link:hover {
+  border-color: var(--brand-accent-bright);
+  transform: translateY(-1px);
+}
+
+.install-strip-compact {
+  margin-top: 2rem;
+}
+
+.tier-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tier-cta-btn {
+  margin-top: 1.25rem;
+  width: 100%;
+}
+
+.dossier-cta-row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+}
+
+.bp-contextual-cta-wrap {
+  margin-top: 1.25rem;
+}
+
+.booking-meta-sep {
+  margin: 0 0.4rem;
+  color: var(--text-muted);
 }
 
