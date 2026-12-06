@@ -246,13 +246,56 @@
     </section>
 
     <!-- ======================================================================
-         Section 02 — Why Organizations Choose Dataxera
+         Section 02 — Try Dataxera Citadel (Quick Install CTA)
          ====================================================================== -->
-    <section class="section-block" id="platform">
+    <section class="section-block" id="try-citadel">
       <div class="container">
         <div class="section-header-split">
           <div>
-            <div class="section-kicker">02 // WHY DATAXERA</div>
+            <div class="section-kicker">02 // TRY DATAXERA CITADEL</div>
+            <h2 class="section-title">
+              Try Dataxera Citadel in Minutes.
+            </h2>
+          </div>
+          <p class="section-lead">
+            Install the Dataxera Citadel management tool in one command, then use it to deploy the platform components onto your Linux or Kubernetes environment.
+          </p>
+        </div>
+
+        <div class="install-command-box" style="margin-top: 0;">
+          <div class="install-command-header">
+            <div>
+              <div class="install-command-kicker">QUICK INSTALL // COMMUNITY EDITION</div>
+              <h3 class="install-command-title">Install the Citadel Management Tool</h3>
+              <p class="install-command-desc">
+                Install the Citadel management web app in seconds, then launch and orchestrate your entire data stack from a single visual control plane:
+              </p>
+            </div>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <a href="products/citadel/index.html" class="btn btn-primary" id="try-citadel-explore-btn">
+                Explore Citadel →
+              </a>
+              <a href="https://github.com/dataxera/citadel" target="_blank" rel="noopener noreferrer" class="btn btn-dark-surface" id="try-citadel-gh-btn">
+                View on GitHub ↗
+              </a>
+            </div>
+          </div>
+          <div class="install-command-bar">
+            <code class="install-command-code" id="home-citadel-install-cmd">curl https://raw.githubusercontent.com/dataxera/citadel/main/scripts/install.sh | sh</code>
+            <button type="button" class="btn-copy-cmd" data-copy-command="curl https://raw.githubusercontent.com/dataxera/citadel/main/scripts/install.sh | sh">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Section 03 — Why Organizations Choose Dataxera
+         ====================================================================== -->
+    <section class="section-block section-subtle" id="platform">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <div class="section-kicker">03 // WHY DATAXERA</div>
             <h2 class="section-title">
               Enterprise Power Without the Enterprise Vendor Tax.
             </h2>
@@ -346,89 +389,6 @@
               <span>GraphRAG Roadmap</span>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         Section 03 — Enterprise Entity 360 Solutions
-         ====================================================================== -->
-    <section class="section-block section-subtle" id="solutions">
-      <div class="container">
-        <div class="section-header-split">
-          <div>
-            <div class="section-kicker">03 // ENTERPRISE ENTITY 360 SOLUTIONS</div>
-            <h2 class="section-title">
-              Enterprise Entity 360 Solutions, Powered by the Dataxera Suite.
-            </h2>
-          </div>
-          <p class="section-lead">
-            Our immediate implementation focus is <strong>Monitoring &amp; Alert 360</strong> (such as natural disaster early warning and operational telemetry). Additional domain extensions—<strong>Customer 360</strong>, <strong>HR 360</strong>, and <strong>Asset &amp; Vendor 360</strong>—are planned on our future Entity 360 roadmap.
-          </p>
-        </div>
-
-        <!-- Interactive Solution Switcher Tabs -->
-        <div class="solutions-tabs-nav" role="tablist" aria-label="Select Entity 360 use case">
-          <button type="button" class="solution-tab active" data-solution="disaster" id="sol-tab-disaster" role="tab">
-            <span class="solution-tab-badge">ACTIVE FOCUS // ONGOING</span>
-            <span class="solution-tab-title">Monitoring &amp; Alert 360</span>
-            <span class="solution-tab-sub">Real-time telemetry &amp; early warning (e.g. natural disaster monitoring)</span>
-          </button>
-
-          <button type="button" class="solution-tab roadmap-tab" data-solution="customer360" id="sol-tab-customer360" role="tab">
-            <span class="solution-tab-badge roadmap-badge">FUTURE ROADMAP</span>
-            <span class="solution-tab-title">Customer 360 Intelligence</span>
-            <span class="solution-tab-sub">Unified customer profiles, lifetime value &amp; churn prevention</span>
-          </button>
-
-          <button type="button" class="solution-tab roadmap-tab" data-solution="hr360" id="sol-tab-hr360" role="tab">
-            <span class="solution-tab-badge roadmap-badge">FUTURE ROADMAP</span>
-            <span class="solution-tab-title">HR 360 &amp; Talent Analytics</span>
-            <span class="solution-tab-sub">Workforce capacity, critical skills &amp; retention insights</span>
-          </button>
-
-          <button type="button" class="solution-tab roadmap-tab" data-solution="asset360" id="sol-tab-asset360" role="tab">
-            <span class="solution-tab-badge roadmap-badge">FUTURE ROADMAP</span>
-            <span class="solution-tab-title">Asset &amp; Vendor 360</span>
-            <span class="solution-tab-sub">Predictive equipment health, inventory &amp; supplier SLAs</span>
-          </button>
-        </div>
-
-        <!-- Active Solution Showcase -->
-        <div class="blueprint-panel" aria-live="polite">
-          <div class="blueprint-top">
-            <div>
-              <span class="blueprint-status-tag entity-tag" id="bp-tag">ACTIVE ENTITY 360 FOCUS // ONGOING IMPLEMENTATION</span>
-              <h3 class="blueprint-headline" id="bp-headline">
-                Monitoring &amp; Alert 360: Real-Time Situational Intelligence &amp; Early Warning
-              </h3>
-              <p class="blueprint-narrative" id="bp-narrative">
-                Monitoring &amp; Alert 360 unifies live sensor telemetry, threshold alerts, and regional asset registries into a single operational command view—built for mission-critical scenarios such as natural disaster early warning (flood, weather, and seismic monitoring), utility grid supervision, and environmental compliance.
-              </p>
-            </div>
-            <div class="blueprint-outcomes" id="bp-outcomes">
-              <!-- Populated by app.js -->
-            </div>
-          </div>
-
-          <div class="blueprint-pipeline-section">
-            <div class="pipeline-section-label">HOW THE DATAXERA SUITE TRANSFORMS RAW DATA INTO EXECUTIVE ACTION</div>
-            <div class="pipeline-stages-grid" id="bp-stages">
-              <!-- Populated by app.js -->
-            </div>
-          </div>
-
-          <div class="blueprint-questions-footer">
-            <div class="questions-footer-info">
-              <h4 id="bp-questions-title">Decisions Enabled for Crisis &amp; Operations Leaders</h4>
-              <p id="bp-questions-desc">
-                Commanders and agency directors get a complete 360° view of affected regions, assets, and communities without manual spreadsheet consolidation.
-              </p>
-            </div>
-            <div class="executive-questions-list" id="bp-questions-list">
-              <!-- Populated by app.js -->
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -661,10 +621,10 @@
         <div>
           <div class="footer-col-title">Entity 360 Solutions</div>
           <ul class="footer-links">
-            <li><a href="#solutions" id="footer-link-disaster">Monitoring &amp; Alert 360</a></li>
-            <li><a href="#solutions" id="footer-link-customer360">Customer 360 (Roadmap)</a></li>
-            <li><a href="#solutions" id="footer-link-hr360">HR 360 (Roadmap)</a></li>
-            <li><a href="#solutions" id="footer-link-asset360">Asset &amp; Vendor 360 (Roadmap)</a></li>
+            <li><a href="solutions/index.html" id="footer-link-disaster">Monitoring &amp; Alert 360</a></li>
+            <li><a href="solutions/index.html" id="footer-link-customer360">Customer 360 (Roadmap)</a></li>
+            <li><a href="solutions/index.html" id="footer-link-hr360">HR 360 (Roadmap)</a></li>
+            <li><a href="solutions/index.html" id="footer-link-asset360">Asset &amp; Vendor 360 (Roadmap)</a></li>
           </ul>
         </div>
 

@@ -314,6 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initStackExplorer();
   initSolutionBlueprints();
   initEnterpriseInquiryForm();
+  initCopyCommandButtons();
 });
 
 function initStickyHeader() {
@@ -516,5 +517,27 @@ function initEnterpriseInquiryForm() {
     feedback.textContent = `Thank you. Your executive briefing request for ${org} (${usecase} — ${env}) has been prepared. Our team can also be reached via github.com/dataxera/citadel.`;
     feedback.classList.add('visible');
     form.reset();
+  });
+}
+
+function initCopyCommandButtons() {
+  const buttons = document.querySelectorAll('[data-copy-command]');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const cmd = btn.getAttribute('data-copy-command');
+      if (!cmd) return;
+      try {
+        await navigator.clipboard.writeText(cmd);
+        const originalText = btn.textContent;
+        btn.textContent = 'Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove('copied');
+        }, 2000);
+      } catch (_) {
+        btn.textContent = 'Copy failed';
+      }
+    });
   });
 }
