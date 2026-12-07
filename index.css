@@ -1665,6 +1665,17 @@ ul, ol {
   color: #ffffff;
 }
 
+.install-command-note {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--text-on-dark-secondary);
+}
+
+.install-command-note strong {
+  color: var(--brand-accent-light, #5eead4);
+  font-weight: 600;
+}
+
 /* ==========================================================================
    Section 06 — About Dataxera & Enterprise Engagement
    ========================================================================== */
